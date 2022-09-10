@@ -4,7 +4,7 @@ Welcome to the E-Learning-for-class-7 wiki!
 
 It will gives option of subjects of class 7th with subject codes(A,B,C,D,E),
 
-For selecting subject codes used `switch()` case statements.
+For selecting subject codes used `switch()` case statement.
 
 ![Screenshot (21)](https://user-images.githubusercontent.com/71869833/189470756-233702e5-77a5-4977-b32a-f06d35d6d926.png)
 
